@@ -1,0 +1,32 @@
+{
+  "test_rows": 3476,
+  "regression": {
+    "model": "Linear Regression",
+    "test_mae_bikes_per_hour": 98.77224002809838,
+    "training_median_baseline_mae_bikes_per_hour": 182.8777330264672,
+    "training_median_baseline_prediction": 130.0
+  },
+  "classification": {
+    "selected_model": "Logistic Regression",
+    "cutoff_bikes_per_hour": 100,
+    "positive_class": "High demand (100 or more rentals)",
+    "test_recall": 0.9572938689217759,
+    "test_precision": 0.9188311688311688,
+    "test_f1": 0.9376682542969559,
+    "test_accuracy": 0.9134062140391255,
+    "confusion_matrix_labels": [
+      "Below 100",
+      "100 or more"
+    ],
+    "confusion_matrix": [
+      [
+        911,
+        200
+      ],
+      [
+        101,
+        2264
+      ]
+    ]
+  }
+}

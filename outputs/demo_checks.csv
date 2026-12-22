@@ -1,0 +1,4 @@
+scenario,season,yr,mnth,hr,holiday,weekday,workingday,weathersit,temp,hum,windspeed,estimated_rentals_bikes_per_hour,alert_class,alert_text
+Low-demand example,4,0,1,4,0,0,0,1,0.06382978723404255,0.3,0.0,0.0,0,Below cutoff
+High-demand example,2,1,6,8,0,2,1,1,0.5957446808510638,0.6,0.14925373134328357,442.38229212164293,1,High demand
+Models disagree example,2,1,7,4,0,2,1,1,0.7021276595744681,0.5,0.14925373134328357,136.38632040958942,0,Below cutoff

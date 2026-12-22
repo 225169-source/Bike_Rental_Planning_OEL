@@ -1,0 +1,35 @@
+DATA INSPECTION
+Rows and columns: (17379, 17)
+Missing cells: 0
+Exact duplicate rows: 0
+Target unit: bikes rented per hour (cnt)
+Binary cutoff: cnt >= 100
+
+CHRONOLOGICAL SPLIT (60/20/20)
+Train: n=10427, below cutoff=4884, at/above cutoff=5543
+Validation: n=3476, below cutoff=1015, at/above cutoff=2461
+Test: n=3476, below cutoff=1111, at/above cutoff=2365
+
+REGRESSION VALIDATION
+Training median baseline MAE: 199.60 bikes/hour
+Linear Regression validation MAE: 106.43 bikes/hour
+
+CLASSIFIER VALIDATION COMPARISON
+                  Classifier Validation recall Validation precision Validation F1 Validation accuracy
+         Logistic Regression             0.978                0.900         0.937               0.907
+Support Vector Machine (SVM)             0.948                0.973         0.961               0.945
+               Random Forest             0.933                0.978         0.955               0.938
+               Decision Tree             0.926                0.941         0.933               0.907
+Selected classifier (highest recall; precision breaks ties): Logistic Regression
+
+FINAL TEST RESULTS
+Linear Regression MAE: 98.77 bikes/hour
+Median baseline MAE: 182.88 bikes/hour
+Selected classifier: Logistic Regression
+Test recall: 0.957; precision: 0.919; F1: 0.938; accuracy: 0.913
+Confusion matrix [[TN, FP], [FN, TP]]:
+[[ 911  200]
+ [ 101 2264]]
+
+Saved pipeline bundle: /workspace/scratch/55fe50a0b0f0/Bike_Rental_Planning_OEL/model/models.joblib
+Saved metrics and chart: /workspace/scratch/55fe50a0b0f0/Bike_Rental_Planning_OEL/outputs
